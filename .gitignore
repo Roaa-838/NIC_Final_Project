@@ -1,0 +1,6 @@
+# Ignore Dataset folders
+train_sampled/
+cifake-real-and-ai-generated-synthetic-images/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
