@@ -57,8 +57,6 @@ In this phase, four distinct metaheuristic algorithms were employed to find the 
 4.  **Particle Swarm Optimization (PSO):** A population-based method where particles update their positions based on personal best and global best known solutions.
 
 ### 3.2 Phase 1 Results
-**Convergence Trajectories:**
-> *[Insert your convergence plot here. Example: `![Convergence Plot](results/Phase1_Convergence_Plot.png)`]*
 
 **Best Configurations Found:**
 
@@ -81,8 +79,6 @@ Based on the validated results from the optimization history, the configuration 
 * **Fitness Function:** Model accuracy on images masked by the selected features, penalized by the number of features used (sparsity).
 
 ### 4.1 Feature Selection Results
-**Pheromone Map / Feature Mask:**
-> *[Insert your ACO Map image here. Example: `![ACO Mask](results/ACO_Mask.png)`]*
 
 **Impact Analysis:**
 The ACO algorithm reduced the feature space from 1024 pixels to **500 pixels** while maintaining an accuracy of **76%**.
@@ -102,8 +98,6 @@ The ACO algorithm reduced the feature space from 1024 pixels to **500 pixels** w
 | **Cognitive (c1)** | `1.85` (approx) |
 | **Social (c2)** | `2.10` (approx) |
 
-**Convergence Log:**
-> *[Insert screenshot of Cuckoo Search logs here]*
 
 ---
 
@@ -115,15 +109,11 @@ Two metaheuristics were applied to optimize Explainable AI (XAI) methods to ensu
 **Objective:** Optimize the weights of the convolutional feature maps to generate a Grad-CAM heatmap that maximizes "Faithfulness" (Deletion Score).
 * **Fitness Metric:** The drop in model confidence when the highlighted region is deleted.
 
-**Visual Result:**
-> *[Insert your Grad-CAM image here. Example: `![Grad-CAM](results/WOA_GradCAM.png)`]*
 
 ### 6.2 Firefly Algorithm (FA) for LIME
 **Objective:** Optimize the segmentation parameters (`num_features`, `kernel_width`) of LIME.
 * **Fitness Metric:** Stability score of the explanation.
 
-**Optimization Logs:**
-> *[Insert screenshot of Firefly logs here]*
 
 ---
 
@@ -139,15 +129,6 @@ The final model, trained using the optimized hyperparameters from Phase 1, achie
 | **F1-Score** | 0.896 | 0.898 | 0.897 |
 | **Accuracy** | **89.67%** | | |
 
-### 7.2 Confusion Matrix
-> *[Insert Confusion Matrix image here. Example: `![Confusion Matrix](results/Confusion_Matrix.png)`]*
 
 ### 7.3 Conclusion
 The integration of nature-inspired algorithms successfully optimized the CNN, improving accuracy from baseline. Furthermore, WOA and Firefly algorithms successfully automated the tuning of XAI methods, resulting in clearer and more faithful visual explanations. The **Bat Algorithm** achieved a perfect fidelity score of **1.0** for SHAP explanations.
-
----
-
-## 8. Appendix: Code Execution Evidence
-
-**Optimization History CSV Snapshot:**
-> *[Insert screenshot of your csv here]*
