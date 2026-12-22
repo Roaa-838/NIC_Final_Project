@@ -4,3 +4,11 @@ cifake-real-and-ai-generated-synthetic-images/
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+
+.env
+.env.*
+!.env.example
+.venv/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
